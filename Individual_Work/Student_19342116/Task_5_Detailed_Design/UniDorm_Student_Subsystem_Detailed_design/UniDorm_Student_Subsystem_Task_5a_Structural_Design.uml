@@ -28,13 +28,13 @@
     <ownedAttribute xmi:type="uml:Property" xmi:id="_LrurYOtTEfGrCPfUWQoQTw" name="parcelStatus" visibility="private">
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
     </ownedAttribute>
-    <ownedAttribute xmi:type="uml:Property" xmi:id="_aZJv0utYEfGrCPfUWQoQTw" name="collectionhistory" type="_vXrDEOtWEfGrCPfUWQoQTw" association="_aZHTkOtYEfGrCPfUWQoQTw">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_aZJv0utYEfGrCPfUWQoQTw" name="collectionRecord" type="_vXrDEOtWEfGrCPfUWQoQTw" association="_aZHTkOtYEfGrCPfUWQoQTw">
       <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_aZMMEOtYEfGrCPfUWQoQTw"/>
       <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_aZMMEetYEfGrCPfUWQoQTw" value="1"/>
     </ownedAttribute>
-    <ownedAttribute xmi:type="uml:Property" xmi:id="_hDEDEutYEfGrCPfUWQoQTw" name="pickupqr" type="_u3A38OtUEfGrCPfUWQoQTw" association="_hDCN4OtYEfGrCPfUWQoQTw">
-      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_kp18gOtYEfGrCPfUWQoQTw" name="LiteralInteger1"/>
-      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_kp18getYEfGrCPfUWQoQTw" name="LiteralUnlimitedNatural1" value="*"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hDEDEutYEfGrCPfUWQoQTw" name="pickupqr" type="_u3A38OtUEfGrCPfUWQoQTw" aggregation="composite" association="_hDCN4OtYEfGrCPfUWQoQTw">
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_Oy8rAOwDEfGJIv5wmT8d3Q" name="LiteralInteger1"/>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_Oy8rAewDEfGJIv5wmT8d3Q" name="LiteralUnlimitedNatural1" value="1"/>
     </ownedAttribute>
     <ownedOperation xmi:type="uml:Operation" xmi:id="_RwrQYOtTEfGrCPfUWQoQTw" name="updateStatus">
       <ownedParameter xmi:type="uml:Parameter" xmi:id="_x9kOoOtTEfGrCPfUWQoQTw" name="newStatus">
@@ -79,9 +79,9 @@
         <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EBoolean"/>
       </ownedParameter>
     </ownedOperation>
-    <ownedOperation xmi:type="uml:Operation" xmi:id="_WpQokOtWEfGrCPfUWQoQTw" name="invalidateToken"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_WpQokOtWEfGrCPfUWQoQTw" name="invalidateQr"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Class" xmi:id="_vXrDEOtWEfGrCPfUWQoQTw" name="CollectionHistory">
+  <packagedElement xmi:type="uml:Class" xmi:id="_vXrDEOtWEfGrCPfUWQoQTw" name="CollectionRecord">
     <ownedAttribute xmi:type="uml:Property" xmi:id="_1BKbIOtWEfGrCPfUWQoQTw" name="collectionId" visibility="private">
       <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
     </ownedAttribute>
@@ -105,7 +105,7 @@
       </ownedParameter>
     </ownedOperation>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_aZHTkOtYEfGrCPfUWQoQTw" name="hasCollectionHistory" memberEnd="_aZJv0utYEfGrCPfUWQoQTw _aZMMEutYEfGrCPfUWQoQTw">
+  <packagedElement xmi:type="uml:Association" xmi:id="_aZHTkOtYEfGrCPfUWQoQTw" name="hasCollectionRecord" memberEnd="_aZJv0utYEfGrCPfUWQoQTw _aZMMEutYEfGrCPfUWQoQTw">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_aZJv0OtYEfGrCPfUWQoQTw" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_aZJv0etYEfGrCPfUWQoQTw" key="nature" value="UML_Nature"/>
     </eAnnotations>
@@ -203,8 +203,8 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_TaJHkuteEfGrCPfUWQoQTw" name="parcelservice" type="_wjhgQOtYEfGrCPfUWQoQTw" association="_TaE2IOteEfGrCPfUWQoQTw"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Dependency" xmi:id="_eWYysOteEfGrCPfUWQoQTw" name="usesParcel" client="_wjhgQOtYEfGrCPfUWQoQTw" supplier="_6CywsOtQEfGrCPfUWQoQTw"/>
-  <packagedElement xmi:type="uml:Dependency" xmi:id="_nq8HQOteEfGrCPfUWQoQTw" name="usesPickupToken" client="_wjhgQOtYEfGrCPfUWQoQTw" supplier="_u3A38OtUEfGrCPfUWQoQTw"/>
-  <packagedElement xmi:type="uml:Dependency" xmi:id="_dBdxsOtfEfGrCPfUWQoQTw" name="usesCollectionHistory" client="_wjhgQOtYEfGrCPfUWQoQTw" supplier="_vXrDEOtWEfGrCPfUWQoQTw"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_nq8HQOteEfGrCPfUWQoQTw" name="usesPickupQr" client="_wjhgQOtYEfGrCPfUWQoQTw" supplier="_u3A38OtUEfGrCPfUWQoQTw"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_dBdxsOtfEfGrCPfUWQoQTw" name="usesCollectionRecord" client="_MWs30OtPEfGrCPfUWQoQTw" supplier="_vXrDEOtWEfGrCPfUWQoQTw"/>
   <packagedElement xmi:type="uml:Dependency" xmi:id="_yE-AsOtfEfGrCPfUWQoQTw" name="usesParcel" client="_pa6-gOtbEfGrCPfUWQoQTw" supplier="_6CywsOtQEfGrCPfUWQoQTw"/>
   <packagedElement xmi:type="uml:Dependency" xmi:id="_CyJIoOtgEfGrCPfUWQoQTw" name="usesCollectionRecord" client="_pa6-gOtbEfGrCPfUWQoQTw" supplier="_vXrDEOtWEfGrCPfUWQoQTw"/>
   <packagedElement xmi:type="uml:Class" xmi:id="_Vd75YOtgEfGrCPfUWQoQTw" name="ParcelNotificationClient">
@@ -218,4 +218,37 @@
     </ownedOperation>
   </packagedElement>
   <packagedElement xmi:type="uml:Dependency" xmi:id="_mOEOsOtgEfGrCPfUWQoQTw" name="usesNotificationClient" client="_wjhgQOtYEfGrCPfUWQoQTw" supplier="_Vd75YOtgEfGrCPfUWQoQTw"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_jxMVoOv6EfGJIv5wmT8d3Q" name="ParcelNotifications">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="__SS6MOv6EfGJIv5wmT8d3Q" name="sendParcelArrivalNotification">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_C95CMOv7EfGJIv5wmT8d3Q" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_GUZD8Ov7EfGJIv5wmT8d3Q" name="parcelId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_Ljwr0Ov7EfGJIv5wmT8d3Q" name="usesParcelNotification" client="_Vd75YOtgEfGrCPfUWQoQTw" supplier="_jxMVoOv6EfGJIv5wmT8d3Q"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_VI_10Ov9EfGJIv5wmT8d3Q" name="ParcelCollection">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_jEVA4OwAEfGJIv5wmT8d3Q" name="validatePickupQr">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mkzeAOwAEfGJIv5wmT8d3Q" name="qrCodeData">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_xKEMgOwAEfGJIv5wmT8d3Q" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EBoolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_9vifQOwAEfGJIv5wmT8d3Q" name="confirmParcelCollection">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_HDSikOwBEfGJIv5wmT8d3Q" name="parcelId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_kGa6kOwBEfGJIv5wmT8d3Q" name="qrCodeData">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_m19qAOwBEfGJIv5wmT8d3Q" name="result" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EBoolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_adEXgOv9EfGJIv5wmT8d3Q" name="usesParcelCollection" client="_wjhgQOtYEfGrCPfUWQoQTw" supplier="_VI_10Ov9EfGJIv5wmT8d3Q"/>
 </uml:Model>
