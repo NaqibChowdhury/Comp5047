@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_q5IRkOwOEfGIJfHEWx6LTQ" type="PapyrusUMLSequenceDiagram" name="Parcel_Service_Sequence_Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_q5IRkewOEfGIJfHEWx6LTQ" type="Interaction_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_q5IRkuwOEfGIJfHEWx6LTQ" type="Interaction_NameLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_q5IRk-wOEfGIJfHEWx6LTQ" type="Interaction_SubfragmentCompartment">
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q5IRlOwOEfGIJfHEWx6LTQ"/>
+    </children>
+    <element xmi:type="uml:Interaction" href="UniDorm_Student_Subsystem_Task_5b_Behaviour_Model.uml#_oAFn4OwOEfGIJfHEWx6LTQ"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q5IRlewOEfGIJfHEWx6LTQ"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_q5IRluwOEfGIJfHEWx6LTQ" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_q5IRl-wOEfGIJfHEWx6LTQ"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_q5IRmOwOEfGIJfHEWx6LTQ" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence">
+    <owner xmi:type="uml:Model" href="UniDorm_Student_Subsystem_Task_5b_Behaviour_Model.uml#_mrOGsOwOEfGIJfHEWx6LTQ"/>
+  </styles>
+  <element xmi:type="uml:Interaction" href="UniDorm_Student_Subsystem_Task_5b_Behaviour_Model.uml#_oAFn4OwOEfGIJfHEWx6LTQ"/>
+</notation:Diagram>
