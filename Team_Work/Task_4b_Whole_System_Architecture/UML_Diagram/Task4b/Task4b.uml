@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_knsDMO2DEfGyMK_QHwg7dQ" name="Task4b">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_kxEBoO2DEfGyMK_QHwg7dQ">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_ydi_wO2DEfGyMK_QHwg7dQ" name="Student Subsystem Services">
+    <packagedElement xmi:type="uml:Component" xmi:id="_woo3IO2EEfGyMK_QHwg7dQ" name="Student Account Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_xiOKgO2EEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_yUqUEO2EEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_yUqUEe2EEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_y5WVgO2EEfGyMK_QHwg7dQ" name="CopyOf_Component1_2">
+        <packagedElement xmi:type="uml:Component" xmi:id="_y5WVge2EEfGyMK_QHwg7dQ" name="Component1"/>
+        <packagedElement xmi:type="uml:Component" xmi:id="_y5WVgu2EEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+          <packagedElement xmi:type="uml:Component" xmi:id="_y5WVg-2EEfGyMK_QHwg7dQ" name="Component1"/>
+        </packagedElement>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_12Z8gO2EEfGyMK_QHwg7dQ" name="Digital Key Access">
+      <packagedElement xmi:type="uml:Component" xmi:id="_12Z8ge2EEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_12Z8gu2EEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_12Z8g-2EEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AQwbgO2FEfGyMK_QHwg7dQ" name="Maintenance Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AQwbge2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AQwbgu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AQwbg-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_CcJVAO2FEfGyMK_QHwg7dQ" name="Visitor and Amenities Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_CcJVAe2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_CcJVAu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_CcJVA-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_F4ybAO2FEfGyMK_QHwg7dQ" name="Parcel Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_F4ybAe2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_F4ybAu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_F4ybA-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_IwK30O2FEfGyMK_QHwg7dQ" name="Accomodation Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_IwK30e2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_IwK30u2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_IwK30-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_TO45cO2FEfGyMK_QHwg7dQ" name="Facilities Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_TO45ce2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_TO45cu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_TO45c-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_V9wTcO2FEfGyMK_QHwg7dQ" name="Student Support Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_V9wTce2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_V9wTcu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_V9wTc-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_aCmo8O2FEfGyMK_QHwg7dQ" name="Billing and Payment Services">
+      <packagedElement xmi:type="uml:Component" xmi:id="_aCmo8e2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_aCmo8u2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_aCmo8-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_zydkQO2DEfGyMK_QHwg7dQ" name="Unidorm-Cloud">
+    <packagedElement xmi:type="uml:Component" xmi:id="_41LQMO2DEfGyMK_QHwg7dQ" name="Identity &amp; Access Management Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_6dyMwO2DEfGyMK_QHwg7dQ" name="Maitenance &amp; Ticket Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_6nwoIO2DEfGyMK_QHwg7dQ" name="CopyOf_Component1_2"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_6tpNsO2DEfGyMK_QHwg7dQ" name="AI/ML Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_6-8ZEO2DEfGyMK_QHwg7dQ" name="Notification Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_7Ch4kO2DEfGyMK_QHwg7dQ" name="Parcel Management Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_7FIgoO2DEfGyMK_QHwg7dQ" name="Accomodation Allocation Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_7HpCEO2DEfGyMK_QHwg7dQ" name="Data Management"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_8oLAsO2DEfGyMK_QHwg7dQ" name="Facility Booking Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_82CdkO2DEfGyMK_QHwg7dQ" name="Visitor Management Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_84JWYO2DEfGyMK_QHwg7dQ" name="Reporting &amp; Analysis Service"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_0PrrwO2DEfGyMK_QHwg7dQ" name="Component4">
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVCCEO2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_2">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCCEe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCCEu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVCCE-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVCCFO2GEfGyMK_QHwg7dQ" name="Te">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCCFe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCCFu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVCCF-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVCpIO2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_3">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpIe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpIu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVCpI-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVCpJO2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_4">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpJe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpJu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVCpJ-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVCpKO2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_7">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpKe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpKu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVCpK-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVCpLO2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_5">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpLe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVCpLu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVCpL-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVDQMO2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_6">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVDQMe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVDQMu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVDQM-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_AVDQNO2GEfGyMK_QHwg7dQ" name="Component1">
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVDQNe2GEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AVDQNu2GEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_AVDQN-2GEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_1rEEoO2DEfGyMK_QHwg7dQ" name="Warden Subsystem Services">
+    <packagedElement xmi:type="uml:Component" xmi:id="_dy_78O2GEfGyMK_QHwg7dQ" name="Shift Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_kk1cIO2GEfGyMK_QHwg7dQ" name="Maintenance Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_oEs1QO2GEfGyMK_QHwg7dQ" name="Parcel Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rDDcwO2GEfGyMK_QHwg7dQ" name="Ticket Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_tLjaUO2GEfGyMK_QHwg7dQ" name="Inspection Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_xYt-UO2GEfGyMK_QHwg7dQ" name="Visitor &amp; Asset Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_1g24YO2GEfGyMK_QHwg7dQ" name="Work Order Service"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_4LJUYO2GEfGyMK_QHwg7dQ" name="Incident &amp; Emergency Service"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_2RX2sO2DEfGyMK_QHwg7dQ" name="Platform Operator Services">
+    <packagedElement xmi:type="uml:Component" xmi:id="_qwil4O2FEfGyMK_QHwg7dQ" name="Broadcast Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_qwil4e2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_qwil4u2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_qwil4-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_q2IQgO2FEfGyMK_QHwg7dQ" name="Tenant Management Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_q2IQge2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_q2IQgu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_q2IQg-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_q5d4YO2FEfGyMK_QHwg7dQ" name="Subscription Management Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_q5d4Ye2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_q5d4Yu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_q5d4Y-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_q9Xg8O2FEfGyMK_QHwg7dQ" name="AI/ML Model Management Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_q9Xg8e2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_q9Xg8u2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_q9Xg8-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rBfzAO2FEfGyMK_QHwg7dQ" name="Usage Metering &amp; Billing Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_rBfzAe2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_rBfzAu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_rBfzA-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rFwn8O2FEfGyMK_QHwg7dQ" name="Benchmarking Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_rFwn8e2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_rFwn8u2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_rFwn8-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rQNkcO2FEfGyMK_QHwg7dQ" name="Operator Security Management Service">
+      <packagedElement xmi:type="uml:Component" xmi:id="_rQNkce2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_rQNkcu2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_rQNkc-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_rSXgkO2FEfGyMK_QHwg7dQ" name="">
+      <packagedElement xmi:type="uml:Component" xmi:id="_rSXgke2FEfGyMK_QHwg7dQ" name="Component1"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_rSXgku2FEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+        <packagedElement xmi:type="uml:Component" xmi:id="_rSXgk-2FEfGyMK_QHwg7dQ" name="Component1"/>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_OAEZQO2HEfGyMK_QHwg7dQ" name="Component7">
+    <packagedElement xmi:type="uml:Component" xmi:id="_PPgn4O2HEfGyMK_QHwg7dQ" name="Component1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_QKEysO2HEfGyMK_QHwg7dQ" name="CopyOf_Component1_1">
+    <packagedElement xmi:type="uml:Component" xmi:id="_QuiKoO2HEfGyMK_QHwg7dQ" name="Component1"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_UIS7wO2HEfGyMK_QHwg7dQ" name="Component1"/>
+</uml:Model>
