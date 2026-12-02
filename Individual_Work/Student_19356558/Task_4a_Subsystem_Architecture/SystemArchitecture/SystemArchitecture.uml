@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_d3CKYOEwEfG0X7o7H1ZWPA" name="SystemArchitecture">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_d6WkIOEwEfG0X7o7H1ZWPA">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_gTU-8OE2EfG0X7o7H1ZWPA" name="Platform Operator Subystems">
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_JkqpoOxCEfGu2sUlRmvy1A" name="Port8" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_UhwCQOxCEfGu2sUlRmvy1A" name="Port9" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_XV6L8OxCEfGu2sUlRmvy1A" name="Port10" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_fKmVwO0-EfGu2sUlRmvy1A" name="Port11" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_Yg8rwO0_EfGu2sUlRmvy1A" name="Port12" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_bAaX0O0_EfGu2sUlRmvy1A" name="Port13" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_GutfkO1HEfGu2sUlRmvy1A" name="Port14" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_RR4hIO38EfGu2sUlRmvy1A" name="Port27" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_oGY-QO39EfGu2sUlRmvy1A" name="Port28" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_iuzZEO3-EfGu2sUlRmvy1A" name="Port29" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_M3lYsO3_EfGu2sUlRmvy1A" name="Port30" aggregation="composite"/>
+    <ownedAttribute xmi:type="uml:Port" xmi:id="_V-c2kO3_EfGu2sUlRmvy1A" name="Port31" aggregation="composite"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_awSIwO1NEfGu2sUlRmvy1A" client="_gTU-8OE2EfG0X7o7H1ZWPA" supplier="_W-1QYO1NEfGu2sUlRmvy1A" contract="_W-1QYO1NEfGu2sUlRmvy1A"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_dfLxQO1IEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_j0hisO1IEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_jkYN4O1IEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_jZ9toO1IEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_jwORgO1IEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_jsVQAO1IEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_HseykO1LEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_TNafIO1LEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_-DWDMO1MEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_NMUNcO1NEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_W-1QYO1NEfGu2sUlRmvy1A">
+      <name xsi:nil="true"/>
+    </nestedClassifier>
+    <packagedElement xmi:type="uml:Component" xmi:id="_hb0RAOE2EfG0X7o7H1ZWPA" name="Benchmarking Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_RxtwYO3_EfGu2sUlRmvy1A" name="Port6" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_4cEZAO1JEfGu2sUlRmvy1A" client="_hb0RAOE2EfG0X7o7H1ZWPA" supplier="_jsVQAO1IEfGu2sUlRmvy1A" contract="_jsVQAO1IEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_SuVhAO1MEfGu2sUlRmvy1A" client="_hb0RAOE2EfG0X7o7H1ZWPA" supplier="_jsVQAO1IEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_DqG3YO1NEfGu2sUlRmvy1A" client="_hb0RAOE2EfG0X7o7H1ZWPA" supplier="_-DWDMO1MEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_SvkaoO1NEfGu2sUlRmvy1A" client="_hb0RAOE2EfG0X7o7H1ZWPA" supplier="_NMUNcO1NEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_kQrg8O1NEfGu2sUlRmvy1A" client="_hb0RAOE2EfG0X7o7H1ZWPA" supplier="_W-1QYO1NEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_jqnD0OE2EfG0X7o7H1ZWPA" name="AI/ML Model Management Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_B3cIQO0_EfGu2sUlRmvy1A" name="Port1" aggregation="composite"/>
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_CYaHUO0_EfGu2sUlRmvy1A" name="Port2" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_x5HCUO1JEfGu2sUlRmvy1A" client="_jqnD0OE2EfG0X7o7H1ZWPA" supplier="_jkYN4O1IEfGu2sUlRmvy1A" contract="_jkYN4O1IEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_CpN3kO1MEfGu2sUlRmvy1A" client="_jqnD0OE2EfG0X7o7H1ZWPA" supplier="_jkYN4O1IEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_nWYK8OE2EfG0X7o7H1ZWPA" name="Operator Security Management Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_yLIPEO38EfGu2sUlRmvy1A" name="Port7" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_sWS6AO1JEfGu2sUlRmvy1A" client="_nWYK8OE2EfG0X7o7H1ZWPA" supplier="_dfLxQO1IEfGu2sUlRmvy1A" contract="_dfLxQO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_6u9osO1JEfGu2sUlRmvy1A" client="_nWYK8OE2EfG0X7o7H1ZWPA" supplier="_j0hisO1IEfGu2sUlRmvy1A" contract="_j0hisO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_AyTrMO1KEfGu2sUlRmvy1A" client="_nWYK8OE2EfG0X7o7H1ZWPA" supplier="_jkYN4O1IEfGu2sUlRmvy1A" contract="_jkYN4O1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_E-L1wO1KEfGu2sUlRmvy1A" client="_nWYK8OE2EfG0X7o7H1ZWPA" supplier="_jZ9toO1IEfGu2sUlRmvy1A" contract="_jZ9toO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_O7Gx4O1KEfGu2sUlRmvy1A" client="_nWYK8OE2EfG0X7o7H1ZWPA" supplier="_jwORgO1IEfGu2sUlRmvy1A" contract="_jwORgO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Q1_KMO1KEfGu2sUlRmvy1A" client="_nWYK8OE2EfG0X7o7H1ZWPA" supplier="_jsVQAO1IEfGu2sUlRmvy1A" contract="_jsVQAO1IEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_q96SUOE2EfG0X7o7H1ZWPA" name="Broadcast Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_IhY-IO1HEfGu2sUlRmvy1A" name="Port1" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_0c50wO1JEfGu2sUlRmvy1A" client="_q96SUOE2EfG0X7o7H1ZWPA" supplier="_jZ9toO1IEfGu2sUlRmvy1A" contract="_jZ9toO1IEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_rEvgoO1LEfGu2sUlRmvy1A" client="_q96SUOE2EfG0X7o7H1ZWPA" supplier="_TNafIO1LEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_H5p2cO1MEfGu2sUlRmvy1A" client="_q96SUOE2EfG0X7o7H1ZWPA" supplier="_jZ9toO1IEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_tjxhUOE2EfG0X7o7H1ZWPA" name="Subscription Management Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_2Y8qsO1JEfGu2sUlRmvy1A" client="_tjxhUOE2EfG0X7o7H1ZWPA" supplier="_jwORgO1IEfGu2sUlRmvy1A" contract="_jwORgO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_OApfUO1LEfGu2sUlRmvy1A" client="_tjxhUOE2EfG0X7o7H1ZWPA" supplier="_HseykO1LEfGu2sUlRmvy1A" contract="_HseykO1LEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_cR27IO1LEfGu2sUlRmvy1A" client="_tjxhUOE2EfG0X7o7H1ZWPA" supplier="_TNafIO1LEfGu2sUlRmvy1A" contract="_TNafIO1LEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_P_QroO1MEfGu2sUlRmvy1A" client="_tjxhUOE2EfG0X7o7H1ZWPA" supplier="_jwORgO1IEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_vouboOE2EfG0X7o7H1ZWPA" name="Usage Metering &amp; Billing Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_ab05gO0-EfGu2sUlRmvy1A" name="Port1" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_v2FaoO1JEfGu2sUlRmvy1A" client="_vouboOE2EfG0X7o7H1ZWPA" supplier="_j0hisO1IEfGu2sUlRmvy1A" contract="_j0hisO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_WboHkO1LEfGu2sUlRmvy1A" client="_vouboOE2EfG0X7o7H1ZWPA" supplier="_TNafIO1LEfGu2sUlRmvy1A" contract="_TNafIO1LEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Hyea8O1NEfGu2sUlRmvy1A" client="_vouboOE2EfG0X7o7H1ZWPA" supplier="_-DWDMO1MEfGu2sUlRmvy1A" contract="_-DWDMO1MEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_gNPgsO1NEfGu2sUlRmvy1A" client="_vouboOE2EfG0X7o7H1ZWPA" supplier="_W-1QYO1NEfGu2sUlRmvy1A" contract="_W-1QYO1NEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_9p76IO1LEfGu2sUlRmvy1A" client="_vouboOE2EfG0X7o7H1ZWPA" supplier="_j0hisO1IEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_MHjaQO1MEfGu2sUlRmvy1A" client="_vouboOE2EfG0X7o7H1ZWPA" supplier="_TNafIO1LEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_yny00OE2EfG0X7o7H1ZWPA" name="Tenant Management Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_tTj-MOvCEfGoMNro0t3rkQ" name="Port1" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_k7PdsO1JEfGu2sUlRmvy1A" client="_yny00OE2EfG0X7o7H1ZWPA" supplier="_dfLxQO1IEfGu2sUlRmvy1A" contract="_dfLxQO1IEfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_MtOIkO1LEfGu2sUlRmvy1A" client="_yny00OE2EfG0X7o7H1ZWPA" supplier="_HseykO1LEfGu2sUlRmvy1A" contract="_HseykO1LEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_23xp0O1LEfGu2sUlRmvy1A" client="_yny00OE2EfG0X7o7H1ZWPA" supplier="_dfLxQO1IEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_5BWlcO1LEfGu2sUlRmvy1A" client="_yny00OE2EfG0X7o7H1ZWPA" supplier="_HseykO1LEfGu2sUlRmvy1A"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_ROVd0OxPEfGu2sUlRmvy1A" name="ITenantProvisioning"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Xaed0O09EfGu2sUlRmvy1A" name="Interface33"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_L6Fi8OvAEfGoMNro0t3rkQ" name="External Subsystems">
+    <packagedElement xmi:type="uml:Component" xmi:id="_PJGcoOvAEfGoMNro0t3rkQ" name="Cloud Infrastructure ">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Mo244O0-EfGu2sUlRmvy1A" client="_PJGcoOvAEfGoMNro0t3rkQ" supplier="_-5NSAO09EfGu2sUlRmvy1A" contract="_-5NSAO09EfGu2sUlRmvy1A"/>
+      <realization xmi:type="uml:ComponentRealization" xmi:id="_3o00oO09EfGu2sUlRmvy1A" client="_t0vrcO09EfGu2sUlRmvy1A" supplier="_PJGcoOvAEfGoMNro0t3rkQ" realizingClassifier="_t0vrcO09EfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_TosNYOvAEfGoMNro0t3rkQ" name="Maitenance &amp; Ticket Service">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_KEowAO07EfGu2sUlRmvy1A" name="Port2" aggregation="composite"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_eeN3QO1GEfGu2sUlRmvy1A" client="_TosNYOvAEfGoMNro0t3rkQ" supplier="_QuZ4UO1GEfGu2sUlRmvy1A" contract="_QuZ4UO1GEfGu2sUlRmvy1A"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_F0VYcO07EfGu2sUlRmvy1A" client="_TosNYOvAEfGoMNro0t3rkQ" supplier="_tjxhUOE2EfG0X7o7H1ZWPA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_T21XEOvAEfGoMNro0t3rkQ" name="Payment Gateway">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_0tDKkO0-EfGu2sUlRmvy1A" client="_T21XEOvAEfGoMNro0t3rkQ" supplier="_iXFf4O0-EfGu2sUlRmvy1A" contract="_iXFf4O0-EfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_T7-VwOvAEfGoMNro0t3rkQ" name="Parcel Management Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_s-BvwO1GEfGu2sUlRmvy1A" client="_T7-VwOvAEfGoMNro0t3rkQ" supplier="_pZfSAO1GEfGu2sUlRmvy1A" contract="_pZfSAO1GEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_T_LawOvAEfGoMNro0t3rkQ" name="Notification Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_WKU5AO1HEfGu2sUlRmvy1A" client="_T_LawOvAEfGoMNro0t3rkQ" supplier="_P_mcIO1HEfGu2sUlRmvy1A" contract="_P_mcIO1HEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_MI6cMO38EfGu2sUlRmvy1A" name="Identity &amp; Access Management">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tb78EO38EfGu2sUlRmvy1A" client="_MI6cMO38EfGu2sUlRmvy1A" supplier="_jdQscO38EfGu2sUlRmvy1A" contract="_jdQscO38EfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_BMVH8O3-EfGu2sUlRmvy1A" name="Data Management">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_HWvbwO3-EfGu2sUlRmvy1A" client="_BMVH8O3-EfGu2sUlRmvy1A" supplier="_5kVb0O39EfGu2sUlRmvy1A" contract="_5kVb0O39EfGu2sUlRmvy1A"/>
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_2D8MUO3_EfGu2sUlRmvy1A" client="_BMVH8O3-EfGu2sUlRmvy1A" supplier="_hGh-QO3_EfGu2sUlRmvy1A" contract="_hGh-QO3_EfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_N5v1wO3-EfGu2sUlRmvy1A" name="AI/ML Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ssgYUO3-EfGu2sUlRmvy1A" client="_N5v1wO3-EfGu2sUlRmvy1A" supplier="_RU6VEO3-EfGu2sUlRmvy1A" contract="_RU6VEO3-EfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_RFDpQO4AEfGu2sUlRmvy1A" name="Reporting &amp; Analysis Service">
+      <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_d1Ls0O4AEfGu2sUlRmvy1A" client="_RFDpQO4AEfGu2sUlRmvy1A" supplier="_-9PIQO3_EfGu2sUlRmvy1A" contract="_-9PIQO3_EfGu2sUlRmvy1A"/>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_pSavwO09EfGu2sUlRmvy1A" client="_JkqpoOxCEfGu2sUlRmvy1A" supplier="_ROVd0OxPEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_t0vrcO09EfGu2sUlRmvy1A" name=""/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_yWRV4O09EfGu2sUlRmvy1A" client="_t0vrcO09EfGu2sUlRmvy1A" supplier="_PJGcoOvAEfGoMNro0t3rkQ"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_-5NSAO09EfGu2sUlRmvy1A" name="ITenantProvisioning">
+    <substitution xmi:type="uml:Substitution" xmi:id="_IVoJIO0-EfGu2sUlRmvy1A" client="_-5NSAO09EfGu2sUlRmvy1A" supplier="_PJGcoOvAEfGoMNro0t3rkQ" contract="_PJGcoOvAEfGoMNro0t3rkQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_CEGgsO0-EfGu2sUlRmvy1A" client="_ROVd0OxPEfGu2sUlRmvy1A" supplier="_-5NSAO09EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_GsZhgO0-EfGu2sUlRmvy1A" client="_-5NSAO09EfGu2sUlRmvy1A" supplier="_PJGcoOvAEfGoMNro0t3rkQ"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_ha2hIO0-EfGu2sUlRmvy1A" name="IPaymentGateway"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_iXFf4O0-EfGu2sUlRmvy1A" name="IPaymentGateway"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_nn4EEO0-EfGu2sUlRmvy1A" client="_fKmVwO0-EfGu2sUlRmvy1A" supplier="_ha2hIO0-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_sF0PAO0-EfGu2sUlRmvy1A" name="Interface15"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_sGBDUO0-EfGu2sUlRmvy1A" client="_ha2hIO0-EfGu2sUlRmvy1A" supplier="_sF0PAO0-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_wLGCUO0-EfGu2sUlRmvy1A" client="_ha2hIO0-EfGu2sUlRmvy1A" supplier="_iXFf4O0-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_4aUtkO0-EfGu2sUlRmvy1A" client="_ab05gO0-EfGu2sUlRmvy1A" supplier="_fKmVwO0-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_53M7QO0-EfGu2sUlRmvy1A" client="_tTj-MOvCEfGoMNro0t3rkQ" supplier="_JkqpoOxCEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_xgWIkO0_EfGu2sUlRmvy1A" client="_CYaHUO0_EfGu2sUlRmvy1A" supplier="_bAaX0O0_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_y4V2QO0_EfGu2sUlRmvy1A" client="_CYaHUO0_EfGu2sUlRmvy1A" supplier="_Yg8rwO0_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_OnRzwO1GEfGu2sUlRmvy1A" name="IMaitenanceFeedback"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_QuZ4UO1GEfGu2sUlRmvy1A" name="IMaitenanceFeedback"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_UOqTAO1GEfGu2sUlRmvy1A" client="_bAaX0O0_EfGu2sUlRmvy1A" supplier="_d3CKYOEwEfG0X7o7H1ZWPA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_VvP8AO1GEfGu2sUlRmvy1A" client="_OnRzwO1GEfGu2sUlRmvy1A" supplier="_d3CKYOEwEfG0X7o7H1ZWPA"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_gXMLEO1GEfGu2sUlRmvy1A" name="IParcelOCRFeedback"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_n870cO1GEfGu2sUlRmvy1A" client="_Yg8rwO0_EfGu2sUlRmvy1A" supplier="_gXMLEO1GEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_pZfSAO1GEfGu2sUlRmvy1A" name="IParcelOCRFeeback"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_sC91sO1GEfGu2sUlRmvy1A" client="_gXMLEO1GEfGu2sUlRmvy1A" supplier="_pZfSAO1GEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_K71nUO1HEfGu2sUlRmvy1A" client="_IhY-IO1HEfGu2sUlRmvy1A" supplier="_GutfkO1HEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_LoQocO1HEfGu2sUlRmvy1A" name="INotif"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_PQ4U8O1HEfGu2sUlRmvy1A" client="_GutfkO1HEfGu2sUlRmvy1A" supplier="_LoQocO1HEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_P_mcIO1HEfGu2sUlRmvy1A" name="INotif"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_S_nQgO1HEfGu2sUlRmvy1A" client="_LoQocO1HEfGu2sUlRmvy1A" supplier="_P_mcIO1HEfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_jHzxMO1JEfGu2sUlRmvy1A" client="_dfLxQO1IEfGu2sUlRmvy1A" supplier="_yny00OE2EfG0X7o7H1ZWPA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_tii_0O1LEfGu2sUlRmvy1A" client="_TNafIO1LEfGu2sUlRmvy1A" supplier="_q96SUOE2EfG0X7o7H1ZWPA"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_XAwvgO38EfGu2sUlRmvy1A" name="Component37"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_ZilMAO38EfGu2sUlRmvy1A" name="IAccessControl"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_iTLe8O38EfGu2sUlRmvy1A" client="_RR4hIO38EfGu2sUlRmvy1A" supplier="_ZilMAO38EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_jdQscO38EfGu2sUlRmvy1A" name="IAccessControl"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_pqsfEO38EfGu2sUlRmvy1A" client="_ZilMAO38EfGu2sUlRmvy1A" supplier="_jdQscO38EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_0EvcEO38EfGu2sUlRmvy1A" client="_yLIPEO38EfGu2sUlRmvy1A" supplier="_RR4hIO38EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_lcEGAO39EfGu2sUlRmvy1A" name="IUsageData"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_rmLe4O39EfGu2sUlRmvy1A" client="_ab05gO0-EfGu2sUlRmvy1A" supplier="_oGY-QO39EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_01NaQO39EfGu2sUlRmvy1A" client="_oGY-QO39EfGu2sUlRmvy1A" supplier="_lcEGAO39EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_5kVb0O39EfGu2sUlRmvy1A" name="IUsageData"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_GBHFkO3-EfGu2sUlRmvy1A" client="_lcEGAO39EfGu2sUlRmvy1A" supplier="_5kVb0O39EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Q9ukIO3-EfGu2sUlRmvy1A" name="IAIModelManagement"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_RU6VEO3-EfGu2sUlRmvy1A" name="IAIModelManagement"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_l4cqkO3-EfGu2sUlRmvy1A" client="_CYaHUO0_EfGu2sUlRmvy1A" supplier="_iuzZEO3-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_nKaBsO3-EfGu2sUlRmvy1A" client="_iuzZEO3-EfGu2sUlRmvy1A" supplier="_Q9ukIO3-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_rptekO3-EfGu2sUlRmvy1A" client="_Q9ukIO3-EfGu2sUlRmvy1A" supplier="_RU6VEO3-EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_Uq7ZMO3_EfGu2sUlRmvy1A" client="_RxtwYO3_EfGu2sUlRmvy1A" supplier="_M3lYsO3_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_YaNuYO3_EfGu2sUlRmvy1A" client="_RxtwYO3_EfGu2sUlRmvy1A" supplier="_V-c2kO3_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_flpaUO3_EfGu2sUlRmvy1A" name="IBenchmarkData"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_hGh-QO3_EfGu2sUlRmvy1A" name="IBenchmarkData"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_sFci4O3_EfGu2sUlRmvy1A" client="_d3CKYOEwEfG0X7o7H1ZWPA" supplier="_flpaUO3_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_ztOMkO3_EfGu2sUlRmvy1A" client="_flpaUO3_EfGu2sUlRmvy1A" supplier="_hGh-QO3_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_6YWn0O3_EfGu2sUlRmvy1A" name="IReporting"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_-9PIQO3_EfGu2sUlRmvy1A" name="IReporting"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_E2wgYO4AEfGu2sUlRmvy1A" client="_V-c2kO3_EfGu2sUlRmvy1A" supplier="_6YWn0O3_EfGu2sUlRmvy1A"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_KMRMgO4AEfGu2sUlRmvy1A" client="_6YWn0O3_EfGu2sUlRmvy1A" supplier="_-9PIQO3_EfGu2sUlRmvy1A"/>
+</uml:Model>
