@@ -302,7 +302,7 @@
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vd-8wetgEfGrCPfUWQoQTw"/>
     </children>
     <element xmi:type="uml:Class" href="UniDorm_Student_Subsystem_Task_5a_Structural_Design.uml#_Vd75YOtgEfGrCPfUWQoQTw"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vd-VoetgEfGrCPfUWQoQTw" x="600" y="760"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vd-VoetgEfGrCPfUWQoQTw" x="600" y="760" width="421"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_jxkJEOv6EfGJIv5wmT8d3Q" type="Interface_Shape">
     <children xmi:type="notation:DecorationNode" xmi:id="_jxl-QOv6EfGJIv5wmT8d3Q" type="Interface_NameLabel"/>
@@ -366,7 +366,7 @@
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VJC5Jev9EfGJIv5wmT8d3Q"/>
     </children>
     <element xmi:type="uml:Interface" href="UniDorm_Student_Subsystem_Task_5a_Structural_Design.uml#_VI_10Ov9EfGJIv5wmT8d3Q"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VJBrAev9EfGJIv5wmT8d3Q" x="100" y="720" width="361"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VJBrAev9EfGJIv5wmT8d3Q" x="20" y="720" width="461"/>
   </children>
   <styles xmi:type="notation:StringValueStyle" xmi:id="_WbRUEetPEfGrCPfUWQoQTw" name="diagram_compatibility_version" stringValue="1.4.0"/>
   <styles xmi:type="notation:DiagramStyle" xmi:id="_WbRUEutPEfGrCPfUWQoQTw"/>
@@ -603,6 +603,6 @@
     <element xmi:type="uml:Dependency" href="UniDorm_Student_Subsystem_Task_5a_Structural_Design.uml#_adEXgOv9EfGJIv5wmT8d3Q"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_adGMsuv9EfGJIv5wmT8d3Q" points="[220, 614, -643984, -643984]$[200, 720, -643984, -643984]"/>
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_adq0cOv9EfGJIv5wmT8d3Q" id="(0.39900249376558605,1.0)"/>
-    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_adrbgOv9EfGJIv5wmT8d3Q" id="(0.33240997229916897,0.0)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_adrbgOv9EfGJIv5wmT8d3Q" id="(0.43383947939262474,0.0)"/>
   </edges>
 </notation:Diagram>
