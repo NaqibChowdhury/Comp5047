@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ActionLanguage="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xsi:schemaLocation="http://www.omg.org/spec/ALF/20120827/ActionLanguage-Profile pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ">
+  <uml:Model xmi:id="_fl_94O_nEfGu2sUlRmvy1A" name="Task5a">
+    <packageImport xmi:type="uml:PackageImport" xmi:id="_fwNCwO_nEfGu2sUlRmvy1A">
+      <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+    </packageImport>
+    <packagedElement xmi:type="uml:Class" xmi:id="_ImFQEO_oEfGu2sUlRmvy1A" name="Tenant">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_WngjcO_oEfGu2sUlRmvy1A" name="activate()">
+        <ownedComment xmi:type="uml:Comment" xmi:id="_moxAkO_oEfGu2sUlRmvy1A">
+          <body>+ activate() </body>
+        </ownedComment>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_weghMO_pEfGu2sUlRmvy1A" name="tenantId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_lsWJsO_qEfGu2sUlRmvy1A" name="universityName">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_r4YOIO_qEfGu2sUlRmvy1A" name="subdomain">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_xYckcO_qEfGu2sUlRmvy1A" name="status" type="_U29EcO_rEfGu2sUlRmvy1A"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_ynJWwO_rEfGu2sUlRmvy1A" name="createdAt"/>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_VSlTsO_vEfGu2sUlRmvy1A" name="tenantconfiguration" type="_zOKBgO_tEfGu2sUlRmvy1A" association="_VSd-8O_vEfGu2sUlRmvy1A">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_VSnv8O_vEfGu2sUlRmvy1A"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_VSnv8e_vEfGu2sUlRmvy1A" value="1"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_3KzyYu_vEfGu2sUlRmvy1A" name="tenantstatus" type="_U29EcO_rEfGu2sUlRmvy1A" association="_3Kvg8O_vEfGu2sUlRmvy1A">
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_3K2OoO_vEfGu2sUlRmvy1A"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_3K2Ooe_vEfGu2sUlRmvy1A" value="1"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_X8A7cO_sEfGu2sUlRmvy1A" name="activate"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_csfn4O_sEfGu2sUlRmvy1A" name="suspend"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ghCQgO_sEfGu2sUlRmvy1A" name="resume"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_jryVQO_sEfGu2sUlRmvy1A" name="archive"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Enumeration" xmi:id="_U29EcO_rEfGu2sUlRmvy1A" name="TenantStatus">
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_hmCmMO_rEfGu2sUlRmvy1A" name="PROVISIONING"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_k7zBEO_rEfGu2sUlRmvy1A" name="ACTIVE"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_nZNesO_rEfGu2sUlRmvy1A" name="SUSPENDED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_phv4gO_rEfGu2sUlRmvy1A" name="ARCHIVED"/>
+      <ownedLiteral xmi:type="uml:EnumerationLiteral" xmi:id="_qv8J8O_rEfGu2sUlRmvy1A" name="PURGED"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_9NylUO_rEfGu2sUlRmvy1A" name="PrimitiveType5"/>
+    <packagedElement xmi:type="uml:DataType" xmi:id="_mc0ScO_sEfGu2sUlRmvy1A" name="DataType6"/>
+    <packagedElement xmi:type="uml:Class" xmi:id="_sOU-EO_sEfGu2sUlRmvy1A" name="TenantLifecycleManager">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_viVsgO_sEfGu2sUlRmvy1A" name="+suspendTenant"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_ziIi4O_sEfGu2sUlRmvy1A" name="resumeTenant"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_1vZrsO_sEfGu2sUlRmvy1A" name="archiveTenant"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_3eEM8O_sEfGu2sUlRmvy1A" name="purgeTenant"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_6izwUO_sEfGu2sUlRmvy1A" name="checkRetentionEligibilty"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_EDn_QO_tEfGu2sUlRmvy1A" name="TenantProvisioningManager">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_I9w-AO_tEfGu2sUlRmvy1A" name="onboardTenant"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_Mv5L0O_tEfGu2sUlRmvy1A" name="configureTenant"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_SJAlkO_tEfGu2sUlRmvy1A" name="checkProvisioningStatus"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_XnK3YO_tEfGu2sUlRmvy1A" name="ResourceProvisioner">
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_eGvi4O_tEfGu2sUlRmvy1A" name="createDatabaseSchema"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_jJec8O_tEfGu2sUlRmvy1A" name="createContainerNamespace"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_mr5a0O_tEfGu2sUlRmvy1A" name="createStorageBucket"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_phqHAO_tEfGu2sUlRmvy1A" name="suspendResources"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_r9iTkO_tEfGu2sUlRmvy1A" name="archiveResouces"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_u1D6UO_tEfGu2sUlRmvy1A" name="purgeResources"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Class" xmi:id="_zOKBgO_tEfGu2sUlRmvy1A" name="TenantConfiguration">
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_-gDzkO_tEfGu2sUlRmvy1A" name="logoUrl">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_A8INYO_uEfGu2sUlRmvy1A" name="primaryColour">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Bcr8wO_uEfGu2sUlRmvy1A" name="secondaryColour">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_B23XUO_uEfGu2sUlRmvy1A" name="typography">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedAttribute xmi:type="uml:Property" xmi:id="_Xo-YwO_uEfGu2sUlRmvy1A" name="customSubdomain">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedAttribute>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_oi48MO_uEfGu2sUlRmvy1A" name="updateBranding"/>
+      <ownedOperation xmi:type="uml:Operation" xmi:id="_rwkZIO_uEfGu2sUlRmvy1A" name="validateSubdomain"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Association" xmi:id="_VSd-8O_vEfGu2sUlRmvy1A" memberEnd="_VSlTsO_vEfGu2sUlRmvy1A _VSnv8u_vEfGu2sUlRmvy1A">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_VSksoO_vEfGu2sUlRmvy1A" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_VSksoe_vEfGu2sUlRmvy1A" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_VSnv8u_vEfGu2sUlRmvy1A" name="tenant" type="_ImFQEO_oEfGu2sUlRmvy1A" association="_VSd-8O_vEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_dFDxgO_vEfGu2sUlRmvy1A" client="_EDn_QO_tEfGu2sUlRmvy1A" supplier="_ImFQEO_oEfGu2sUlRmvy1A"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_i3-LUO_vEfGu2sUlRmvy1A" client="_EDn_QO_tEfGu2sUlRmvy1A" supplier="_XnK3YO_tEfGu2sUlRmvy1A"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_lE4HwO_vEfGu2sUlRmvy1A" client="_EDn_QO_tEfGu2sUlRmvy1A" supplier="_zOKBgO_tEfGu2sUlRmvy1A"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_oq_54O_vEfGu2sUlRmvy1A" client="_sOU-EO_sEfGu2sUlRmvy1A" supplier="_ImFQEO_oEfGu2sUlRmvy1A"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_q1y9gO_vEfGu2sUlRmvy1A" client="_sOU-EO_sEfGu2sUlRmvy1A" supplier="_XnK3YO_tEfGu2sUlRmvy1A"/>
+    <packagedElement xmi:type="uml:Association" xmi:id="_3Kvg8O_vEfGu2sUlRmvy1A" memberEnd="_3KzyYu_vEfGu2sUlRmvy1A _3K2Oou_vEfGu2sUlRmvy1A">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3KzyYO_vEfGu2sUlRmvy1A" source="org.eclipse.papyrus">
+        <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_3KzyYe_vEfGu2sUlRmvy1A" key="nature" value="UML_Nature"/>
+      </eAnnotations>
+      <ownedEnd xmi:type="uml:Property" xmi:id="_3K2Oou_vEfGu2sUlRmvy1A" name="tenant" type="_ImFQEO_oEfGu2sUlRmvy1A" association="_3Kvg8O_vEfGu2sUlRmvy1A"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Interaction" xmi:id="_FuTRAO_wEfGu2sUlRmvy1A" name="Interaction18"/>
+    <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_Y4-20O_oEfGu2sUlRmvy1A">
+      <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Y5EWYO_oEfGu2sUlRmvy1A" source="http://www.eclipse.org/uml2/2.0.0/UML">
+        <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+      </eAnnotations>
+      <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+    </profileApplication>
+  </uml:Model>
+  <ActionLanguage:TextualRepresentation xmi:id="_mozc0O_oEfGu2sUlRmvy1A" base_Comment="_moxAkO_oEfGu2sUlRmvy1A" language="org.eclipse.papyrus.uml.textedit.property.xtext.UmlProperty"/>
+</xmi:XMI>
