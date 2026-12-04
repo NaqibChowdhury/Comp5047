@@ -3,10 +3,12 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_k3sdEOf8EfGFN9HVlxXqwQ">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Component" xmi:id="_5dNSEOgIEfGFN9HVlxXqwQ" name="UniDorm Student Subsystem" useCase="_YWFDsOgJEfGFN9HVlxXqwQ _vAdJ4OgJEfGFN9HVlxXqwQ _iREQsOgKEfGFN9HVlxXqwQ _wmvVwOgKEfGFN9HVlxXqwQ _y0LdsOgKEfGFN9HVlxXqwQ _5XpKsOgKEfGFN9HVlxXqwQ _BQy4QOgLEfGFN9HVlxXqwQ _EfTboOgLEfGFN9HVlxXqwQ _IrfIMOgLEfGFN9HVlxXqwQ _XAYxMOgLEfGFN9HVlxXqwQ _cX8rwOgLEfGFN9HVlxXqwQ _f943sOgLEfGFN9HVlxXqwQ _hI-KwOgLEfGFN9HVlxXqwQ _vVLKwOgLEfGFN9HVlxXqwQ _zgRSMOgLEfGFN9HVlxXqwQ _1SyYsOgLEfGFN9HVlxXqwQ _AAIFIOgMEfGFN9HVlxXqwQ _Cx6QQOgMEfGFN9HVlxXqwQ _GlvHMOgMEfGFN9HVlxXqwQ _ItsSMOgMEfGFN9HVlxXqwQ _Umd9YOgUEfGFN9HVlxXqwQ _g9BqYOgUEfGFN9HVlxXqwQ _zqZvgOgUEfGFN9HVlxXqwQ">
+  <packagedElement xmi:type="uml:Component" xmi:id="_5dNSEOgIEfGFN9HVlxXqwQ" name="UniDorm Student Subsystem" useCase="_YWFDsOgJEfGFN9HVlxXqwQ _vAdJ4OgJEfGFN9HVlxXqwQ _iREQsOgKEfGFN9HVlxXqwQ _wmvVwOgKEfGFN9HVlxXqwQ _y0LdsOgKEfGFN9HVlxXqwQ _5XpKsOgKEfGFN9HVlxXqwQ _BQy4QOgLEfGFN9HVlxXqwQ _EfTboOgLEfGFN9HVlxXqwQ _IrfIMOgLEfGFN9HVlxXqwQ _XAYxMOgLEfGFN9HVlxXqwQ _cX8rwOgLEfGFN9HVlxXqwQ _f943sOgLEfGFN9HVlxXqwQ _hI-KwOgLEfGFN9HVlxXqwQ _vVLKwOgLEfGFN9HVlxXqwQ _zgRSMOgLEfGFN9HVlxXqwQ _1SyYsOgLEfGFN9HVlxXqwQ _AAIFIOgMEfGFN9HVlxXqwQ _Cx6QQOgMEfGFN9HVlxXqwQ _GlvHMOgMEfGFN9HVlxXqwQ _ItsSMOgMEfGFN9HVlxXqwQ _Umd9YOgUEfGFN9HVlxXqwQ _g9BqYOgUEfGFN9HVlxXqwQ _zqZvgOgUEfGFN9HVlxXqwQ _PgovwO_aEfGItdqHS6lqgg _kQiGQO_aEfGItdqHS6lqgg">
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_YWFDsOgJEfGFN9HVlxXqwQ" name="Authenticate Student" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_vAdJ4OgJEfGFN9HVlxXqwQ" name="Manage Lifestyle Profile" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_iREQsOgKEfGFN9HVlxXqwQ" name="View/Manage Tenancy Contract" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_iREQsOgKEfGFN9HVlxXqwQ" name="View Tenancy Contract" subject="_5dNSEOgIEfGFN9HVlxXqwQ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_bVm9MO_bEfGItdqHS6lqgg" name="ExtensionPoint1"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_wmvVwOgKEfGFN9HVlxXqwQ" name="Unlock Doors" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_y0LdsOgKEfGFN9HVlxXqwQ" name="Manage Visitor Passes" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_5XpKsOgKEfGFN9HVlxXqwQ" name="Request Temporary Amenities" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
@@ -25,8 +27,21 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_GlvHMOgMEfGFN9HVlxXqwQ" name="View Rent and Charges" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ItsSMOgMEfGFN9HVlxXqwQ" name="Make Payments" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Umd9YOgUEfGFN9HVlxXqwQ" name="Complete Move-In Checklist" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_g9BqYOgUEfGFN9HVlxXqwQ" name="View/Dispute Deposit Deductions" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_zqZvgOgUEfGFN9HVlxXqwQ" name="Pay for Laundry" subject="_5dNSEOgIEfGFN9HVlxXqwQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_g9BqYOgUEfGFN9HVlxXqwQ" name="Dispute Deposit Deductions" subject="_5dNSEOgIEfGFN9HVlxXqwQ">
+      <extend xmi:type="uml:Extend" xmi:id="_04JjUO_bEfGItdqHS6lqgg" extendedCase="_PgovwO_aEfGItdqHS6lqgg" extensionLocation="_04KxcO_bEfGItdqHS6lqgg"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_ebqvMO_bEfGItdqHS6lqgg" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_zqZvgOgUEfGFN9HVlxXqwQ" name="Pay for Laundry" subject="_5dNSEOgIEfGFN9HVlxXqwQ">
+      <include xmi:type="uml:Include" xmi:id="_RLoucO_ZEfGItdqHS6lqgg" addition="_ItsSMOgMEfGFN9HVlxXqwQ"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_PgovwO_aEfGItdqHS6lqgg" name="View Deposit Deductions" subject="_5dNSEOgIEfGFN9HVlxXqwQ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_UVe-0O_aEfGItdqHS6lqgg" name="ExtensionPoint1"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_04KxcO_bEfGItdqHS6lqgg" name="ExtensionPoint2"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_kQiGQO_aEfGItdqHS6lqgg" name="Sign Tenancy contract" subject="_5dNSEOgIEfGFN9HVlxXqwQ">
+      <extend xmi:type="uml:Extend" xmi:id="_bVlIAO_bEfGItdqHS6lqgg" extendedCase="_iREQsOgKEfGFN9HVlxXqwQ" extensionLocation="_bVm9MO_bEfGItdqHS6lqgg"/>
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_oHtMIO_aEfGItdqHS6lqgg" name="ExtensionPoint1"/>
+    </ownedUseCase>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_Bto3MOgJEfGFN9HVlxXqwQ" name="Student"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_3dH0MOgJEfGFN9HVlxXqwQ" memberEnd="_3dJpYegJEfGFN9HVlxXqwQ _3dKQcOgJEfGFN9HVlxXqwQ">
@@ -242,7 +257,7 @@
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_nqEKIOgUEfGFN9HVlxXqwQ" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_nqEKIegUEfGFN9HVlxXqwQ" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_nqEKIugUEfGFN9HVlxXqwQ" name="view/dispute deposit deductions" type="_g9BqYOgUEfGFN9HVlxXqwQ" association="_nqCU8OgUEfGFN9HVlxXqwQ"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_nqEKIugUEfGFN9HVlxXqwQ" name="view/dispute deposit deductions" type="_PgovwO_aEfGItdqHS6lqgg" association="_nqCU8OgUEfGFN9HVlxXqwQ"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_nqExMOgUEfGFN9HVlxXqwQ" name="student/resident" type="_Bto3MOgJEfGFN9HVlxXqwQ" association="_nqCU8OgUEfGFN9HVlxXqwQ"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Association" xmi:id="_31mkoOgUEfGFN9HVlxXqwQ" memberEnd="_31nLsugUEfGFN9HVlxXqwQ _31nywOgUEfGFN9HVlxXqwQ">
